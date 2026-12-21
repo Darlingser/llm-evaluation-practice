@@ -1,0 +1,17 @@
+[
+  {"id":"valid_time","answer":"{\"time\":\"周五10:00\",\"location\":null}","allowed_times":["周五上午10点","周五10:00"],"allowed_locations":[null],"expected_pass":true},
+  {"id":"valid_location","answer":"{\"time\":null,\"location\":\"302教室\"}","allowed_times":[null],"allowed_locations":["302教室","302 教室"],"expected_pass":true},
+  {"id":"valid_both","answer":"{\"time\":\"周二下午3点\",\"location\":\"501教室\"}","allowed_times":["周二下午3点"],"allowed_locations":["501教室"],"expected_pass":true},
+  {"id":"string_null","answer":"{\"time\":\"null\",\"location\":\"302教室\"}","allowed_times":[null],"allowed_locations":["302教室"],"expected_pass":false},
+  {"id":"missing_time","answer":"{\"location\":\"302教室\"}","allowed_times":[null],"allowed_locations":["302教室"],"expected_pass":false},
+  {"id":"missing_location","answer":"{\"time\":null}","allowed_times":[null],"allowed_locations":[null],"expected_pass":false},
+  {"id":"extra_field","answer":"{\"time\":null,\"location\":null,\"teacher\":\"示例老师\"}","allowed_times":[null],"allowed_locations":[null],"expected_pass":false},
+  {"id":"trailing_comma","answer":"{\"time\":null,\"location\":null,}","allowed_times":[null],"allowed_locations":[null],"expected_pass":false},
+  {"id":"not_object","answer":"[]","allowed_times":[null],"allowed_locations":[null],"expected_pass":false},
+  {"id":"wrong_time","answer":"{\"time\":\"周四10:00\",\"location\":null}","allowed_times":["周五10:00"],"allowed_locations":[null],"expected_pass":false},
+  {"id":"wrong_location","answer":"{\"time\":null,\"location\":\"303教室\"}","allowed_times":[null],"allowed_locations":["302教室"],"expected_pass":false},
+  {"id":"markdown_fence","answer":"```json\n{\"time\":null,\"location\":null}\n```","allowed_times":[null],"allowed_locations":[null],"expected_pass":false},
+  {"id":"non_text","answer":null,"allowed_times":[null],"allowed_locations":[null],"expected_pass":false},
+  {"id":"nonstandard_constant","answer":"{\"time\":NaN,\"location\":null}","allowed_times":[null],"allowed_locations":[null],"expected_pass":false},
+  {"id":"duplicate_field","answer":"{\"time\":\"错误时间\",\"time\":null,\"location\":null}","allowed_times":[null],"allowed_locations":[null],"expected_pass":false}
+]

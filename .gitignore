@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.swp
+*.swo
+results/
+batch_results.json
+call_record.json
+deepseek_anwser.txt
+report.md
+ziduan_report.md

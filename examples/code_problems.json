@@ -1,0 +1,21 @@
+[
+  {
+    "id": "add",
+    "solution": "def add(a, b):\n    return a + b\n",
+    "tests": [
+      "assert add(1, 2) == 3",
+      "assert add(0, 0) == 0",
+      "assert add(-1, 1) == 0",
+      "assert add(-1,-2) ==-3"
+    ]
+  },
+  {
+    "id": "is_simple_power",
+    "solution": "def is_simple_power(x, n):\n    if x == 1:\n        return True\n    if n <= 1:\n        return False\n    while x % n == 0:\n        x = x // n\n    return x == 1\n",
+    "tests": [
+      "assert is_simple_power(8, 2) == True",
+      "assert is_simple_power(9, 3) == True",
+      "assert is_simple_power(10, 2) == False"
+    ]
+  }
+]

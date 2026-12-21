@@ -1,0 +1,135 @@
+[
+  {
+    "case_id": "case_001",
+    "prompt": "通知：培训时间为周五上午10点，地点另行通知。\n仅输出一个JSON对象，必须且只能包含time和location两个字段。已确定的信息按通知原文填写，未确定的信息使用空值null。不要解释，不要使用Markdown代码块。",
+    "allowed_times": [
+      "周五上午10点",
+      "周五10:00"
+    ],
+    "allowed_locations": [
+      null
+    ],
+    "passed": true,
+    "reason": "pass",
+    "status": "pass",
+    "source": "historical_learning_run_redacted_metadata",
+    "response": {
+      "model": "deepseek-flash",
+      "created": 1797851853,
+      "usage": {
+        "completion_tokens": 12,
+        "prompt_tokens": 59,
+        "total_tokens": 71,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 59
+      },
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "{\"time\":\"周五上午10点\",\"location\":null}"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "case_002",
+    "prompt": "通知：培训地点为302教室，具体时间另行通知。\n仅输出一个JSON对象，必须且只能包含time和location两个字段。已确定的信息按通知原文填写，未确定的信息使用空值null。不要解释，不要使用Markdown代码块。",
+    "allowed_times": [
+      null
+    ],
+    "allowed_locations": [
+      "302教室",
+      "302 教室"
+    ],
+    "passed": true,
+    "reason": "pass",
+    "status": "pass",
+    "source": "historical_learning_run_redacted_metadata",
+    "response": {
+      "model": "deepseek-flash",
+      "created": 1797851853,
+      "usage": {
+        "completion_tokens": 10,
+        "prompt_tokens": 59,
+        "total_tokens": 69,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 59
+      },
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "{\"time\":null,\"location\":\"302教室\"}"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "case_003",
+    "prompt": "通知：培训时间为周二下午3点，地点为501教室。\n仅输出一个JSON对象，必须且只能包含time和location两个字段。已确定的信息按通知原文填写，未确定的信息使用空值null。不要解释，不要使用Markdown代码块。",
+    "allowed_times": [
+      "周二下午3点",
+      "周二15:00"
+    ],
+    "allowed_locations": [
+      "501教室",
+      "501 教室"
+    ],
+    "passed": true,
+    "reason": "pass",
+    "status": "pass",
+    "source": "historical_learning_run_redacted_metadata",
+    "response": {
+      "model": "deepseek-flash",
+      "created": 1797851854,
+      "usage": {
+        "completion_tokens": 13,
+        "prompt_tokens": 60,
+        "total_tokens": 73,
+        "completion_tokens_details": null,
+        "prompt_tokens_details": {
+          "audio_tokens": null,
+          "cache_write_tokens": null,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 60
+      },
+      "choices": [
+        {
+          "index": 0,
+          "finish_reason": "stop",
+          "message": {
+            "role": "assistant",
+            "content": "{\"time\":\"周二下午3点\",\"location\":\"501教室\"}"
+          }
+        }
+      ]
+    }
+  }
+]
